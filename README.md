@@ -1,6 +1,10 @@
 # SkillBridge — Industry-Ready WebApp
 
-A local academic MVP built with Python, Flask, SQLite, HTML, CSS, JavaScript and REST APIs.
+**Live Demo:** [Open SkillBridge](https://skill-bridge-rahul.onrender.com)
+
+An academic MVP built with Python, Flask, SQLite, HTML, CSS, JavaScript and REST APIs.
+
+> The address `http://127.0.0.1:5000` below is only for local testing on your own computer. For the public website, use the Live Demo link above.
 
 ## Run on Windows (VS Code)
 1. Extract the ZIP and open the folder containing `app.py` and `requirements.txt` in VS Code.
@@ -12,7 +16,7 @@ A local academic MVP built with Python, Flask, SQLite, HTML, CSS, JavaScript and
    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
    .\.venv\Scripts\python.exe app.py
    ```
-4. Open http://127.0.0.1:5000 in your browser. Keep the terminal open while using the site.
+4. For local testing only, open http://127.0.0.1:5000 in your browser. Keep the terminal open while using the local version.
 
 PowerShell activation is not required. If `.venv\Scripts\python.exe` is not found, first run `py -m venv .venv` from the folder containing `app.py`. Do not confuse `.venv` with `.ven`.
 
